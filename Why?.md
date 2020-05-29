@@ -23,3 +23,12 @@ Cloudflare doesn't support subdomain level API tokens, only Global API tokens. T
 What do?
 
 # What do.
+
+TLSential holds DNS API credentials so it can do automated Let's Encrypt renewal for configured sites/certificates. 
+
+1. Configure a certificate for a domain (or list of domains), 
+2. Set a renewal period (ie. every 45 days), 
+3. Download the generated private key using a per-certificate passcode,
+4. Download the certificate on a regular basis for renewal.
+
+This allows endpoints to never have certificates that are more powerful than necessary. It also limits exposure of any DNS credentials for your organization. 
